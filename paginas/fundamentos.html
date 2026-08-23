@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fundamentos de electrónica: voltaje, corriente, resistencia, potencia y Ley de Ohm explicados paso a paso en La Ruta del Electrónico.">
+  <title>Fundamentos | La Ruta del Electrónico</title>
+  <link rel="icon" href="../img/logo-ruta-electronico.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <header class="header" id="inicio">
+    <div class="contenedor nav">
+      <a class="marca" href="../index.html" aria-label="La Ruta del Electrónico, inicio">
+        <img class="marca-icono" src="../img/logo-ruta-electronico.svg" alt="">
+        <span class="marca-texto"><span class="marca-ruta">La Ruta del</span><span class="marca-electronico">Electrónico</span></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="menu" id="menu" aria-label="Navegación principal">
+        <a href="../index.html">Inicio</a>
+        <a href="fundamentos.html" class="activo">Fundamentos</a>
+        <a href="formulas.html">Fórmulas</a>
+        <a href="circuitos.html">Circuitos</a>
+        <a href="componentes.html">Componentes</a>
+        <a href="microcontroladores.html">Microcontroladores</a>
+        <a href="software.html">Software</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="consejos.html">Consejos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagina-hero fundamentos-hero">
+      <div class="contenedor pagina-hero-grid">
+        <div>
+          <p class="etiqueta">PRIMERA PARADA · FUNDAMENTOS</p>
+          <h1>Entiende qué pasa dentro de un circuito</h1>
+          <p>Antes de conectar componentes o programar un microcontrolador, conviene dominar cinco ideas: voltaje, corriente, resistencia, potencia y Ley de Ohm.</p>
+        </div>
+        <img class="pagina-icono" src="../img/logo-ruta-electronico.svg" alt="">
+      </div>
+    </section>
+
+    <section class="contenido-pagina circuito-superficie">
+      <div class="contenedor contenido-grid fundamentos-layout">
+        <aside class="nota-ruta fundamentos-aside">
+          <span>En esta parada</span>
+          <strong>Fundamentos</strong>
+          <p>Recorre los conceptos en este orden para que las fórmulas tengan sentido.</p>
+          <nav class="fundamentos-nav" aria-label="Temas de fundamentos">
+            <a href="#voltaje"><b>01</b> Voltaje</a>
+            <a href="#corriente"><b>02</b> Corriente</a>
+            <a href="#resistencia"><b>03</b> Resistencia</a>
+            <a href="#potencia"><b>04</b> Potencia</a>
+            <a href="#ley-ohm"><b>05</b> Ley de Ohm</a>
+          </nav>
+        </aside>
+
+        <div class="fundamentos-contenido">
+          <section class="intro-fundamentos">
+            <p class="etiqueta">ANTES DE EMPEZAR</p>
+            <h2>Piensa en un circuito como un sistema de flujo</h2>
+            <p>Una comparación útil es imaginar agua moviéndose por una tubería. No es una equivalencia perfecta, pero ayuda a visualizar qué hace cada magnitud.</p>
+            <div class="analogia-grid">
+              <div><span>V</span><strong>Voltaje</strong><small>La presión que impulsa.</small></div>
+              <div><span>I</span><strong>Corriente</strong><small>El flujo que circula.</small></div>
+              <div><span>R</span><strong>Resistencia</strong><small>La oposición al flujo.</small></div>
+              <div><span>P</span><strong>Potencia</strong><small>La rapidez con que se usa energía.</small></div>
+            </div>
+          </section>
+
+          <article class="concepto-card" id="voltaje">
+            <div class="concepto-cabecera">
+              <span class="concepto-num">01</span>
+              <div>
+                <p class="concepto-kicker">DIFERENCIA DE POTENCIAL</p>
+                <h2>Voltaje</h2>
+              </div>
+              <span class="simbolo-grande">V</span>
+            </div>
+            <p>El voltaje es la diferencia de potencial eléctrico entre dos puntos. Es la causa que puede impulsar el movimiento de carga eléctrica dentro de un circuito.</p>
+            <div class="concepto-detalles">
+              <div class="dato-clave"><span>Unidad</span><strong>voltios (V)</strong></div>
+              <div class="dato-clave"><span>Se mide</span><strong>entre dos puntos</strong></div>
+              <div class="dato-clave"><span>Instrumento</span><strong>voltímetro o multímetro</strong></div>
+            </div>
+            <div class="nota-tecnica"><strong>Idea clave:</strong> una fuente de 5 V establece una diferencia de potencial de 5 voltios entre sus terminales.</div>
+          </article>
+
+          <article class="concepto-card" id="corriente">
+            <div class="concepto-cabecera">
+              <span class="concepto-num">02</span>
+              <div>
+                <p class="concepto-kicker">MOVIMIENTO DE CARGA</p>
+                <h2>Corriente eléctrica</h2>
+              </div>
+              <span class="simbolo-grande">I</span>
+            </div>
+            <p>La corriente eléctrica representa la cantidad de carga que atraviesa una sección de un conductor por unidad de tiempo. Para que exista corriente debe haber un camino cerrado.</p>
+            <div class="concepto-detalles">
+              <div class="dato-clave"><span>Unidad</span><strong>amperios (A)</strong></div>
+              <div class="dato-clave"><span>Submúltiplos comunes</span><strong>mA y µA</strong></div>
+              <div class="dato-clave"><span>Instrumento</span><strong>amperímetro o multímetro</strong></div>
+            </div>
+            <div class="nota-tecnica advertencia"><strong>Al medir corriente:</strong> el multímetro se conecta en serie con el circuito; no se coloca directamente entre positivo y negativo como al medir voltaje.</div>
+          </article>
+
+          <article class="concepto-card" id="resistencia">
+            <div class="concepto-cabecera">
+              <span class="concepto-num">03</span>
+              <div>
+                <p class="concepto-kicker">OPOSICIÓN AL PASO DE CORRIENTE</p>
+                <h2>Resistencia</h2>
+              </div>
+              <span class="simbolo-grande">R</span>
+            </div>
+            <p>La resistencia es la oposición que presenta un material o componente al paso de la corriente eléctrica. En un circuito se utiliza para limitar corriente, dividir voltaje y establecer condiciones de funcionamiento.</p>
+            <div class="concepto-detalles">
+              <div class="dato-clave"><span>Unidad</span><strong>ohmios (Ω)</strong></div>
+              <div class="dato-clave"><span>Múltiplos comunes</span><strong>kΩ y MΩ</strong></div>
+              <div class="dato-clave"><span>Componente típico</span><strong>resistor</strong></div>
+            </div>
+            <div class="conversiones">
+              <span>1 kΩ = 1 000 Ω</span>
+              <span>1 MΩ = 1 000 000 Ω</span>
+            </div>
+          </article>
+
+          <article class="concepto-card" id="potencia">
+            <div class="concepto-cabecera">
+              <span class="concepto-num">04</span>
+              <div>
+                <p class="concepto-kicker">CONSUMO Y TRANSFERENCIA DE ENERGÍA</p>
+                <h2>Potencia eléctrica</h2>
+              </div>
+              <span class="simbolo-grande">P</span>
+            </div>
+            <p>La potencia indica qué tan rápido un elemento entrega, consume o transforma energía eléctrica. Es importante para elegir resistencias, fuentes y dispositivos que soporten el trabajo del circuito.</p>
+            <div class="formula-box">
+              <span>Fórmula básica</span>
+              <strong>P = V × I</strong>
+              <small>P en watts, V en voltios e I en amperios.</small>
+            </div>
+            <div class="concepto-detalles">
+              <div class="dato-clave"><span>Unidad</span><strong>watt (W)</strong></div>
+              <div class="dato-clave"><span>Ejemplo</span><strong>5 V × 0.1 A = 0.5 W</strong></div>
+            </div>
+          </article>
+
+          <article class="concepto-card concepto-destacado" id="ley-ohm">
+            <div class="concepto-cabecera">
+              <span class="concepto-num">05</span>
+              <div>
+                <p class="concepto-kicker">LA RELACIÓN FUNDAMENTAL</p>
+                <h2>Ley de Ohm</h2>
+              </div>
+              <span class="simbolo-grande">Ω</span>
+            </div>
+            <p>La Ley de Ohm relaciona voltaje, corriente y resistencia. Si conoces dos de estas magnitudes, puedes calcular la tercera.</p>
+
+            <div class="formulas-grid">
+              <div class="formula-box"><span>Voltaje</span><strong>V = I × R</strong><small>Voltios</small></div>
+              <div class="formula-box"><span>Corriente</span><strong>I = V / R</strong><small>Amperios</small></div>
+              <div class="formula-box"><span>Resistencia</span><strong>R = V / I</strong><small>Ohmios</small></div>
+            </div>
+
+            <section class="ejemplo-resuelto">
+              <div class="ejemplo-titulo">
+                <span>Ejemplo resuelto</span>
+                <h3>Resistencia de 1 kΩ conectada a 5 V</h3>
+              </div>
+              <p><strong>Problema:</strong> una resistencia de 1 kΩ está conectada a una fuente de 5 V. ¿Qué corriente circula?</p>
+              <div class="pasos-ejemplo">
+                <div><b>1</b><p><strong>Datos</strong><br>V = 5 V<br>R = 1 kΩ = 1 000 Ω</p></div>
+                <div><b>2</b><p><strong>Fórmula</strong><br>I = V / R</p></div>
+                <div><b>3</b><p><strong>Sustitución</strong><br>I = 5 / 1 000 = 0.005 A</p></div>
+                <div class="resultado"><b>4</b><p><strong>Resultado</strong><br>I = 5 mA</p></div>
+              </div>
+            </section>
+
+            <div class="nota-tecnica"><strong>Comprueba la lógica:</strong> con el mismo voltaje, si la resistencia aumenta, la corriente disminuye. Si la resistencia disminuye, la corriente aumenta.</div>
+          </article>
+
+          <section class="resumen-fundamentos">
+            <div>
+              <p class="etiqueta">RESUMEN RÁPIDO</p>
+              <h2>Qué debes recordar</h2>
+            </div>
+            <div class="resumen-lista">
+              <p><span>V</span> El voltaje impulsa.</p>
+              <p><span>I</span> La corriente circula.</p>
+              <p><span>R</span> La resistencia se opone.</p>
+              <p><span>P</span> La potencia indica cuánto trabajo eléctrico se realiza por unidad de tiempo.</p>
+              <p><span>Ω</span> La Ley de Ohm relaciona V, I y R.</p>
+            </div>
+          </section>
+
+          <section class="siguiente-parada">
+            <div>
+              <p class="etiqueta">SIGUIENTE PARADA</p>
+              <h2>Ahora sí: empieza a analizar circuitos</h2>
+              <p>Después de dominar estos conceptos, el siguiente paso será trabajar conexiones en serie y paralelo, divisores de voltaje y las leyes de Kirchhoff.</p>
+            </div>
+            <a class="boton boton-principal" href="circuitos.html">Ir a Circuitos</a>
+          </section>
+
+          <a class="volver-arriba" href="#inicio">↑ Volver arriba</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor footer-grid">
+      <div class="footer-marca">
+        <a class="marca" href="../index.html" aria-label="La Ruta del Electrónico, inicio">
+          <img class="marca-icono" src="../img/logo-ruta-electronico.svg" alt="">
+          <span class="marca-texto"><span class="marca-ruta">La Ruta del</span><span class="marca-electronico">Electrónico</span></span>
+        </a>
+        <p>Conecta ideas. Construye soluciones.</p>
+      </div>
+      <p>Recursos educativos de Ingeniería Electrónica · 2026</p>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>

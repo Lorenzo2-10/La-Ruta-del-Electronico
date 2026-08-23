@@ -1,0 +1,29 @@
+CÓMO AGREGAR OTRO CIRCUITO A “MIS CIRCUITOS”
+
+1. Guarda la foto o captura del circuito en:
+   img/mis-circuitos/
+
+2. Abre:
+   plantillas/plantilla-circuito.html
+
+3. Copia el bloque TARJETA y pégalo dentro de:
+   paginas/circuitos.html → <div class="mis-circuitos-grid">
+
+4. Copia el bloque FICHA y pégalo dentro de:
+   paginas/circuitos.html → <section class="fichas-circuitos">
+
+5. Cambia MC-XX por el siguiente número. Ejemplo: MC-04.
+
+6. Usa un ID único. Ejemplo:
+   href="#circuito-riego"
+   id="circuito-riego"
+   Los dos deben ser exactamente iguales.
+
+7. Cambia la ruta de la imagen. Ejemplo:
+   ../img/mis-circuitos/riego.png
+
+8. Completa nombre, descripción, nivel, tipo, tecnología, componentes,
+   entradas, funcionamiento, salidas y lo aprendido.
+
+No es necesario modificar JavaScript para agregar una ficha nueva.
+Normalmente tampoco es necesario tocar el CSS si usas la plantilla existente.

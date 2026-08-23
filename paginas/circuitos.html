@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Circuitos en La Ruta del Electrónico. Circuitos explicados desde montajes básicos hasta sistemas más avanzados.">
+  <title>Circuitos | La Ruta del Electrónico</title>
+  <link rel="icon" href="../img/logo-ruta-electronico.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <header class="header">
+    <div class="contenedor nav">
+      <a class="marca" href="../index.html" aria-label="La Ruta del Electrónico, inicio">
+        <img class="marca-icono" src="../img/logo-ruta-electronico.svg" alt="">
+        <span class="marca-texto"><span class="marca-ruta">La Ruta del</span><span class="marca-electronico">Electrónico</span></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="menu" id="menu" aria-label="Navegación principal"><a href="../index.html">Inicio</a><a href="fundamentos.html">Fundamentos</a><a href="formulas.html">Fórmulas</a><a href="circuitos.html" class="activo">Circuitos</a><a href="componentes.html">Componentes</a><a href="microcontroladores.html">Microcontroladores</a><a href="software.html">Software</a><a href="proyectos.html">Proyectos</a><a href="consejos.html">Consejos</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagina-hero">
+      <div class="contenedor pagina-hero-grid">
+        <div>
+          <p class="etiqueta">LA RUTA DEL ELECTRÓNICO</p>
+          <h1>Circuitos</h1>
+          <p>Circuitos explicados desde montajes básicos hasta sistemas más avanzados.</p>
+        </div>
+        <img class="pagina-icono" src="../img/logo-ruta-electronico.svg" alt="">
+      </div>
+    </section>
+
+    <section class="contenido-pagina circuito-superficie">
+      <div class="contenedor contenido-grid">
+        <aside class="nota-ruta">
+          <span>En esta parada</span>
+          <strong>Circuitos</strong>
+          <p>Contenido organizado para avanzar de forma gradual y práctica.</p>
+          <nav class="circuitos-nav" aria-label="Secciones de circuitos">
+            <a href="#nivel-basico">01 · Nivel básico</a>
+            <a href="#nivel-intermedio">02 · Nivel intermedio</a>
+            <a href="#nivel-avanzado">03 · Nivel avanzado</a>
+            <a href="#mis-circuitos">04 · Mis circuitos</a>
+          </nav>
+        </aside>
+
+        <div class="circuitos-contenido">
+          <section class="niveles-circuitos" aria-labelledby="titulo-niveles">
+            <div class="cabecera-contenido">
+              <p class="circuito-kicker">APRENDE POR NIVEL</p>
+              <h2 id="titulo-niveles">De lo básico a sistemas más completos</h2>
+              <p>Estos temas sirven como ruta de estudio. Cada nivel irá creciendo con explicaciones, diagramas y ejemplos.</p>
+            </div>
+
+            <article class="bloque" id="nivel-basico">
+              <span class="bloque-num">01</span>
+              <div>
+                <h2>Nivel básico</h2>
+                <p>LED con resistencia, divisor de voltaje, pulsadores, resistencias en serie y paralelo.</p>
+              </div>
+            </article>
+
+            <article class="bloque" id="nivel-intermedio">
+              <span class="bloque-num">02</span>
+              <div>
+                <h2>Nivel intermedio</h2>
+                <p>Transistores, relés, temporizador 555, rectificadores, reguladores y sensores.</p>
+              </div>
+            </article>
+
+            <article class="bloque" id="nivel-avanzado">
+              <span class="bloque-num">03</span>
+              <div>
+                <h2>Nivel avanzado</h2>
+                <p>Control de motores, PWM, fuentes conmutadas, IoT, comunicación entre microcontroladores y sistemas embebidos.</p>
+              </div>
+            </article>
+          </section>
+
+          <section class="mis-circuitos" id="mis-circuitos" aria-labelledby="titulo-mis-circuitos">
+            <div class="mis-circuitos-cabecera">
+              <div>
+                <p class="circuito-kicker">EXPERIENCIA PRÁCTICA</p>
+                <h2 id="titulo-mis-circuitos">Mis circuitos</h2>
+                <p>Circuitos que he realizado y que pueden servir como referencia para otros estudiantes.</p>
+              </div>
+              <span class="mis-circuitos-marca">04</span>
+            </div>
+
+            <div class="mis-circuitos-grid">
+              <article class="circuito-personal-card">
+                <div class="circuito-card-top">
+                  <span class="circuito-estado">Simulación</span>
+                  <span class="circuito-numero">MC-01</span>
+                </div>
+                <h3>Cerradura electrónica con PIC</h3>
+                <p>Acceso mediante contraseña con teclado matricial, LCD e indicadores de estado.</p>
+                <dl class="circuito-meta">
+                  <div><dt>Nivel</dt><dd>Intermedio</dd></div>
+                  <div><dt>Tipo</dt><dd>Simulación</dd></div>
+                  <div><dt>Tecnología</dt><dd>PIC + LCD + teclado</dd></div>
+                </dl>
+                <a class="circuito-ver" href="#circuito-cerradura-pic">Ver circuito <span>→</span></a>
+              </article>
+
+              <article class="circuito-personal-card">
+                <div class="circuito-card-top">
+                  <span class="circuito-estado">Montaje físico</span>
+                  <span class="circuito-numero">MC-02</span>
+                </div>
+                <h3>ESP32 con Ubidots: sensor y relé</h3>
+                <p>Lectura analógica enviada a la nube y control remoto de un relé desde un dashboard.</p>
+                <dl class="circuito-meta">
+                  <div><dt>Nivel</dt><dd>Intermedio</dd></div>
+                  <div><dt>Tipo</dt><dd>Montaje físico</dd></div>
+                  <div><dt>Tecnología</dt><dd>ESP32 + IoT</dd></div>
+                </dl>
+                <a class="circuito-ver" href="#circuito-esp32-ubidots">Ver circuito <span>→</span></a>
+              </article>
+
+              <article class="circuito-personal-card">
+                <div class="circuito-card-top">
+                  <span class="circuito-estado">Simulación en Proteus</span>
+                  <span class="circuito-numero">MC-03</span>
+                </div>
+                <h3>ALU de 4 bits</h3>
+                <p>Unidad aritmético-lógica didáctica con operaciones lógicas, suma binaria y selección de resultados mediante multiplexores.</p>
+                <dl class="circuito-meta">
+                  <div><dt>Nivel</dt><dd>Intermedio</dd></div>
+                  <div><dt>Tipo</dt><dd>Simulación</dd></div>
+                  <div><dt>Tecnología</dt><dd>TTL 74LS + lógica digital</dd></div>
+                </dl>
+                <a class="circuito-ver" href="#circuito-alu">Ver circuito <span>→</span></a>
+              </article>
+            </div>
+          </section>
+
+          <section class="fichas-circuitos" aria-label="Fichas de circuitos realizados">
+            <article class="ficha-circuito" id="circuito-cerradura-pic">
+              <div class="ficha-circuito-cabecera">
+                <div>
+                  <span class="ficha-etiqueta">MC-01 · PIC</span>
+                  <h2>Cerradura electrónica mediante contraseña</h2>
+                </div>
+                <a href="#mis-circuitos">Volver a Mis circuitos ↑</a>
+              </div>
+              <p class="ficha-intro">El circuito permite ingresar una clave desde un teclado matricial. El microcontrolador procesa la entrada y muestra el estado del acceso en una pantalla LCD, además de utilizar indicadores visuales para representar apertura o bloqueo.</p>
+              <div class="ficha-grid">
+                <div>
+                  <span>Componentes principales</span>
+                  <p>PIC, LCD 16×2, teclado matricial 4×4, LEDs, resistencias y circuito de reloj.</p>
+                </div>
+                <div>
+                  <span>Qué se aprende</span>
+                  <p>Lectura de teclado, manejo de LCD, lógica condicional y control de salidas digitales.</p>
+                </div>
+                <div>
+                  <span>Documentación útil</span>
+                  <p>Diagrama, conexiones, programa, pruebas y fallas encontradas durante la simulación.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="ficha-circuito" id="circuito-esp32-ubidots">
+              <div class="ficha-circuito-cabecera">
+                <div>
+                  <span class="ficha-etiqueta">MC-02 · IoT</span>
+                  <h2>ESP32 con lectura analógica y control de relé</h2>
+                </div>
+                <a href="#mis-circuitos">Volver a Mis circuitos ↑</a>
+              </div>
+              <p class="ficha-intro">El ESP32 toma una lectura analógica, la envía a Ubidots para visualizarla y recibe una orden desde el dashboard para encender o apagar un relé.</p>
+              <div class="ficha-grid">
+                <div>
+                  <span>Componentes principales</span>
+                  <p>ESP32, potenciómetro o sensor analógico, módulo de relé, alimentación y conexión WiFi.</p>
+                </div>
+                <div>
+                  <span>Qué se aprende</span>
+                  <p>ADC, conexión WiFi, publicación de datos, control remoto y conceptos básicos de IoT.</p>
+                </div>
+                <div>
+                  <span>Documentación útil</span>
+                  <p>Conexiones, código del ESP32, configuración del dashboard y solución de errores de comunicación.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="ficha-circuito ficha-circuito-destacada" id="circuito-alu">
+              <div class="ficha-circuito-cabecera">
+                <div>
+                  <span class="ficha-etiqueta">MC-03 · LÓGICA DIGITAL</span>
+                  <h2>ALU de 4 bits</h2>
+                </div>
+                <a href="#mis-circuitos">Volver a Mis circuitos ↑</a>
+              </div>
+
+              <p class="ficha-intro">Esta ALU didáctica fue realizada en Proteus. Combina bloques de lógica digital con un sumador binario de 4 bits y multiplexores para seleccionar la ruta de salida mediante las señales S0 y S1.</p>
+
+              <figure class="circuito-imagen">
+                <img src="../img/mis-circuitos/alu.png" alt="Circuito ALU de 4 bits realizado en Proteus">
+                <figcaption>Montaje de la ALU en Proteus. Se observan las entradas A0–A3 y B0–B3, selectores S0/S1, multiplexores, sumador y salidas por LED.</figcaption>
+              </figure>
+
+              <section class="componentes-circuito" aria-labelledby="componentes-alu">
+                <div class="subtitulo-circuito">
+                  <span>01</span>
+                  <h3 id="componentes-alu">Componentes utilizados</h3>
+                </div>
+                <div class="componentes-grid">
+                  <div><strong>2 × 74LS153</strong><span>Multiplexores dobles 4 a 1.</span></div>
+                  <div><strong>1 × 74LS83</strong><span>Sumador binario de 4 bits.</span></div>
+                  <div><strong>74LS08</strong><span>Compuertas AND utilizadas en las operaciones lógicas.</span></div>
+                  <div><strong>74LS32</strong><span>Compuertas OR.</span></div>
+                  <div><strong>74LS04</strong><span>Inversores NOT.</span></div>
+                  <div><strong>4 × compuertas XOR</strong><span>El modelo exacto no se distingue en la captura.</span></div>
+                  <div><strong>10 × entradas lógicas</strong><span>A0–A3, B0–B3, S0 y S1.</span></div>
+                  <div><strong>6 × LEDs</strong><span>Indicadores visibles B, C y Y1–Y4.</span></div>
+                </div>
+              </section>
+
+              <div class="ficha-grid ficha-grid-ampliada">
+                <div>
+                  <span>Entradas</span>
+                  <p>A0–A3 y B0–B3 representan dos palabras binarias de 4 bits. S0 y S1 se utilizan para seleccionar la operación o la ruta de salida.</p>
+                </div>
+                <div>
+                  <span>Funcionamiento</span>
+                  <p>Las compuertas generan resultados lógicos y el 74LS83 realiza la suma. Los 74LS153 seleccionan qué resultado se presenta en las salidas.</p>
+                </div>
+                <div>
+                  <span>Salidas</span>
+                  <p>Los LEDs permiten observar visualmente el resultado de la operación y las señales auxiliares de la ALU.</p>
+                </div>
+                <div>
+                  <span>Qué se aprende</span>
+                  <p>Álgebra booleana, suma binaria, multiplexación, selección de funciones y diseño modular de lógica combinacional.</p>
+                </div>
+              </div>
+
+              <aside class="nota-circuito">
+                <strong>Nota sobre la lista de componentes</strong>
+                <p>La lista anterior se basa en los componentes visibles en la captura del montaje. Si más adelante se dispone del archivo de Proteus o de la lista completa de materiales, se puede ampliar con cantidades y referencias exactas.</p>
+              </aside>
+            </article>
+          </section>
+
+          <!--
+            PARA AGREGAR OTRO CIRCUITO EN EL FUTURO:
+            1) Guarda su imagen dentro de img/mis-circuitos/.
+            2) Abre plantillas/plantilla-circuito.html y copia la TARJETA dentro de .mis-circuitos-grid.
+            3) Copia la FICHA dentro de .fichas-circuitos.
+            4) Usa el mismo ID en href="#circuito-nombre" y en id="circuito-nombre".
+            5) Cambia nombre, nivel, tipo, tecnología, imagen, componentes y explicación.
+          -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor footer-grid">
+      <div class="footer-marca">
+        <a class="marca" href="../index.html" aria-label="La Ruta del Electrónico, inicio">
+          <img class="marca-icono" src="../img/logo-ruta-electronico.svg" alt="">
+          <span class="marca-texto"><span class="marca-ruta">La Ruta del</span><span class="marca-electronico">Electrónico</span></span>
+        </a>
+        <p>Conecta ideas. Construye soluciones.</p>
+      </div>
+      <p>Recursos educativos de Ingeniería Electrónica · 2026</p>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>

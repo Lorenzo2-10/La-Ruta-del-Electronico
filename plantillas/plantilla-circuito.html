@@ -1,0 +1,60 @@
+<!-- ============================================================
+     PLANTILLA PARA AGREGAR UN CIRCUITO NUEVO
+     1. Copia la TARJETA dentro de <div class="mis-circuitos-grid">.
+     2. Copia la FICHA dentro de <section class="fichas-circuitos">.
+     3. Usa exactamente el mismo ID en el href de la tarjeta y en la ficha.
+     4. Guarda la imagen en img/mis-circuitos/.
+     ============================================================ -->
+
+<!-- TARJETA -->
+<article class="circuito-personal-card">
+  <div class="circuito-card-top">
+    <span class="circuito-estado">TIPO_DE_MONTAJE</span>
+    <span class="circuito-numero">MC-XX</span>
+  </div>
+  <h3>NOMBRE_DEL_CIRCUITO</h3>
+  <p>DESCRIPCION_CORTA</p>
+  <dl class="circuito-meta">
+    <div><dt>Nivel</dt><dd>NIVEL</dd></div>
+    <div><dt>Tipo</dt><dd>TIPO</dd></div>
+    <div><dt>Tecnología</dt><dd>TECNOLOGIA</dd></div>
+  </dl>
+  <a class="circuito-ver" href="#circuito-NOMBRE-ID">Ver circuito <span>→</span></a>
+</article>
+
+<!-- FICHA -->
+<article class="ficha-circuito" id="circuito-NOMBRE-ID">
+  <div class="ficha-circuito-cabecera">
+    <div>
+      <span class="ficha-etiqueta">MC-XX · CATEGORIA</span>
+      <h2>NOMBRE_DEL_CIRCUITO</h2>
+    </div>
+    <a href="#mis-circuitos">Volver a Mis circuitos ↑</a>
+  </div>
+
+  <p class="ficha-intro">EXPLICACION_GENERAL_DEL_CIRCUITO</p>
+
+  <figure class="circuito-imagen">
+    <!-- RUTA_DE_LA_IMAGEN: reemplaza el src por ../img/mis-circuitos/tu-imagen.png -->
+    <img src="../img/logo-ruta-electronico.svg" alt="NOMBRE_DEL_CIRCUITO">
+    <figcaption>DESCRIPCION_DE_LA_IMAGEN</figcaption>
+  </figure>
+
+  <section class="componentes-circuito">
+    <div class="subtitulo-circuito">
+      <span>01</span>
+      <h3>Componentes utilizados</h3>
+    </div>
+    <div class="componentes-grid">
+      <div><strong>CANTIDAD × COMPONENTE</strong><span>FUNCION_DEL_COMPONENTE</span></div>
+      <div><strong>CANTIDAD × COMPONENTE</strong><span>FUNCION_DEL_COMPONENTE</span></div>
+    </div>
+  </section>
+
+  <div class="ficha-grid ficha-grid-ampliada">
+    <div><span>Entradas</span><p>DESCRIPCION</p></div>
+    <div><span>Funcionamiento</span><p>DESCRIPCION</p></div>
+    <div><span>Salidas</span><p>DESCRIPCION</p></div>
+    <div><span>Qué se aprende</span><p>DESCRIPCION</p></div>
+  </div>
+</article>

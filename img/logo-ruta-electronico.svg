@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title desc">
+  <title id="title">Logo La Ruta del Electrónico</title>
+  <desc id="desc">Ruta formada por pistas de circuito electrónico que termina en un marcador de ubicación.</desc>
+  <defs>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00D4FF"/>
+      <stop offset="1" stop-color="#00BBA7"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 176h34c16 0 25-7 25-20 0-14-10-20-25-20H54c-14 0-24-8-24-21 0-15 11-23 27-23h55c17 0 27-8 27-22 0-13-10-21-24-21H82" stroke="#EAF6FA" stroke-width="9"/>
+    <path d="M41 193h50c24 0 40-14 40-35 0-12-5-21-14-27M58 112h43c12 0 20-7 20-18 0-10-8-17-19-17H66" stroke="url(#cyan)" stroke-width="7"/>
+    <path d="M38 150H18M31 94H12M79 50H56M148 110h31M146 140h48" stroke="#00D4FF" stroke-width="6"/>
+    <circle cx="18" cy="150" r="6" stroke="#EAF6FA" stroke-width="5"/>
+    <circle cx="12" cy="94" r="6" stroke="#00D4FF" stroke-width="5"/>
+    <circle cx="56" cy="50" r="6" stroke="#EAF6FA" stroke-width="5"/>
+    <circle cx="179" cy="110" r="6" stroke="#EAF6FA" stroke-width="5"/>
+    <circle cx="194" cy="140" r="6" stroke="#00D4FF" stroke-width="5"/>
+    <path d="M168 28c-17 0-31 13-31 30 0 23 31 53 31 53s31-30 31-53c0-17-14-30-31-30Z" fill="#00D4FF" stroke="#00D4FF" stroke-width="4"/>
+    <circle cx="168" cy="58" r="10" fill="#0B1D2D" stroke="#EAF6FA" stroke-width="4"/>
+    <ellipse cx="168" cy="113" rx="30" ry="10" stroke="#00BBA7" stroke-width="5" opacity=".75"/>
+  </g>
+</svg>
